@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Useful Engine and the Lazy Bear</title>
+    <style>
+        /* Base page styling with a comic-book tone */
+        body {
+            background-color: #faf4eb;
+            color: #222;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Arial', sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            background-color: #0053a0;
+            color: #fff;
+            padding: 15px 30px;
+            border: 5px solid #000;
+            box-shadow: 7px 7px 0px #ffcc00;
+            text-transform: uppercase;
+            font-size: 2.5rem;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .intro-text {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            background: #fff;
+            border: 3px solid #000;
+            padding: 20px;
+            box-shadow: 5px 5px 0px #000;
+        }
+
+        /* Comic layout setup */
+        .comic-wrapper {
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .chapter-title {
+            background: #e63946;
+            color: white;
+            padding: 5px 15px;
+            display: inline-block;
+            border: 3px solid #000;
+            font-weight: bold;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .comic-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        /* Individual comic panels */
+        .panel {
+            background-color: #fff;
+            border: 4px solid #000;
+            box-shadow: 8px 8px 0px #000;
+            height: 400px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .panel img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Narrative blocks */
+        .narration-box {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            right: 12px;
+            background-color: #fffde0;
+            border: 2px solid #000;
+            padding: 8px 12px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+            z-index: 5;
+        }
+
+        /* Speech text bubbles */
+        .dialogue {
+            position: absolute;
+            background-color: #fff;
+            border: 2px solid #000;
+            border-radius: 25px;
+            padding: 12px 18px;
+            max-width: 200px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            line-height: 1.3;
+            z-index: 5;
+            box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+        }
+
+        /* Placement presets for dialogue */
+        .pos-left { bottom: 20px; left: 20px; }
+        .pos-right { bottom: 20px; right: 20px; }
+        .pos-top-right { top: 120px; right: 20px; }
+
+        /* Bottom section controls */
+        footer {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .nav-button {
+            background-color: #ffcc00;
+            border: 3px solid #000;
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 5px 5px 0px #000;
+            text-decoration: none;
+            color: #000;
+            display: inline-block;
+        }
+
+        .nav-button:hover {
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Thomas &amp; Rilakkuma</h1>
+        <div class="intro-text">
+            <strong>Prologue:</strong> The Island of Sodor is famous for its bustling railways and hard-working engines. Thomas the Tank Engine loves nothing more than being perfectly on time. However, today is not a normal day on the North Western Railway. A mysterious, oversized package from Japan was accidentally left near the scenic tracks of the Whispering Woods, and inside is a very relaxed visitor who doesn't care about timetables at all.
+        </div>
+    </header>
+
+    <main class="comic-wrapper">
+        <div class="chapter-title">Act I: The Discovery</div>
+        
+        <div class="comic-grid">
+            <div class="panel">
+                <div class="narration-box">
+                    Thomas puffed cheerfully down the branch line, his blue paint gleaming under the bright morning sun. He was carrying a heavy load of timber, keeping a sharp eye on the tracks ahead.
+                </div>
+                <img src="https://via.placeholder.com/500x400?text=[Thomas+Puffing+by+Woods]" alt="Thomas on the tracks">
+                <div class="dialogue pos-left">
+                    "Clickity-clack, wheels on the track! Sir Topham Hatt will be so pleased if I arrive ahead of schedule!"
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="narration-box">
+                    Suddenly, just past the bend, a large, soft shape blocked the path. Sitting directly on a patch of grass right next to the rails was a giant, round brown bear wearing a bright yellow zipper on his back.
+                </div>
+                <img src="https://via.placeholder.com/500x400?text=[Rilakkuma+Sitting+by+Rails]" alt="Rilakkuma relaxing">
+                <div class="dialogue pos-right">
+                    "Yawn... This breeze feels wonderful. Maybe it is time for a second breakfast..."
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="narration-box">
+                    Thomas screeched to a halt, his brakes grinding hard. He stared in utter amazement. He had seen many things on Sodor, but never a giant plush bear eating pancakes by the side of the track.
+                </div>
+                <img src="https://via.placeholder.com/500x400?text=[Thomas+Stops+In+Surprise]" alt="Thomas surprised">
+                <div class="dialogue pos-left">
+                    "Cinders and ashes! Hello there! You can't sit so close to the line, it isn't safe for a bear!"
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="narration-box">
+                    Rilakkuma slowly looked up, completely unbothered by the loud steam engine. He smiled gently, patted his stomach, and offered a small, sweet rice dumpling toward the big blue train.
+                </div>
+                <img src="https://via.placeholder.com/500x400?text=[Rilakkuma+Offers+Dango]" alt="Rilakkuma sharing food">
+                <div class="dialogue pos-right">
+                    "Don't worry, little blue train. Stress makes your gears rust. Would you like a sweet dango snack?"
+                </div>
+            </div>
+        </div>
+
+        <div class="chapter-title">Act II: An Unlikely Partnership</div>
+
+        <div class="comic-grid">
+            <div class="panel">
+                <div class="narration-box">
+                    Thomas didn't know what dango was, but he realized the soft bear meant no harm. Since his pistons were quite hot from the sudden stop, he decided a short rest wouldn't hurt his schedule after all.
+                </div>
+                <img src="https://via.placeholder.com/500x400?text=[Thomas+and+Rilakkuma+Talking]" alt="Thomas resting">
+                <div class="dialogue pos-left">
+                    "Well, I suppose a Really Useful Engine can spare two minutes to make a new friend. I am Thomas!"
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="narration-box">
+                    The two spent the afternoon sharing stories—Thomas explained how steam boilers work, while Rilakkuma demonstrated the absolute finest techniques for taking a perfect afternoon nap in the shade.
+                </div>
+                <img src="https://via.placeholder.com/500x400?text=[Sunset+at+the+Station]" alt="Sunset friendship">
+                <div class="dialogue pos-top-right">
+                    "Tomorrow, I will show you the big station, Rilakkuma!"
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#" class="nav-button">Read Chapter 2</a>
+    </footer>
+
+</body>
+</html>
