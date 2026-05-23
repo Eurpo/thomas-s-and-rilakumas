@@ -68,55 +68,60 @@
             margin-bottom: 40px;
         }
 
-        /* Individual comic panels */
+        /* Individual comic panels styled as text/graphic blocks */
         .panel {
             background-color: #fff;
             border: 4px solid #000;
             box-shadow: 8px 8px 0px #000;
-            height: 400px;
+            height: 420px;
             position: relative;
-            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 15px;
+            box-sizing: border-box;
         }
 
-        .panel img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+        /* Scene Visual Description Block (Replacing Images) */
+        .scene-description {
+            background-color: #f0f0f0;
+            border: 2px dashed #666;
+            padding: 10px;
+            font-size: 0.85rem;
+            color: #555;
+            text-align: center;
+            font-style: italic;
+            margin-top: 50px;
         }
 
         /* Narrative blocks */
         .narration-box {
-            position: absolute;
-            top: 12px;
-            left: 12px;
-            right: 12px;
             background-color: #fffde0;
             border: 2px solid #000;
             padding: 8px 12px;
             font-size: 0.95rem;
             line-height: 1.4;
-            z-index: 5;
+            font-weight: bold;
         }
 
         /* Speech text bubbles */
         .dialogue {
-            position: absolute;
             background-color: #fff;
             border: 2px solid #000;
             border-radius: 25px;
             padding: 12px 18px;
-            max-width: 200px;
+            max-width: 85%;
             font-size: 0.9rem;
             font-weight: bold;
             line-height: 1.3;
-            z-index: 5;
             box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+            align-self: flex-start;
         }
 
-        /* Placement presets for dialogue */
-        .pos-left { bottom: 20px; left: 20px; }
-        .pos-right { bottom: 20px; right: 20px; }
-        .pos-top-right { top: 120px; right: 20px; }
+        .dialogue.right {
+            align-self: flex-end;
+            background-color: #f9f9f9;
+        }
 
         /* Bottom section controls */
         footer {
@@ -159,8 +164,10 @@
                 <div class="narration-box">
                     Thomas puffed cheerfully down the branch line, his blue paint gleaming under the bright morning sun. He was carrying a heavy load of timber, keeping a sharp eye on the tracks ahead.
                 </div>
-                <img src="https://via.placeholder.com/500x400?text=[Thomas+Puffing+by+Woods]" alt="Thomas on the tracks">
-                <div class="dialogue pos-left">
+                <div class="scene-description">
+                    [SCENE: Thomas chugging along a winding track lined with green trees]
+                </div>
+                <div class="dialogue">
                     "Clickity-clack, wheels on the track! Sir Topham Hatt will be so pleased if I arrive ahead of schedule!"
                 </div>
             </div>
@@ -169,8 +176,10 @@
                 <div class="narration-box">
                     Suddenly, just past the bend, a large, soft shape blocked the path. Sitting directly on a patch of grass right next to the rails was a giant, round brown bear wearing a bright yellow zipper on his back.
                 </div>
-                <img src="https://via.placeholder.com/500x400?text=[Rilakkuma+Sitting+by+Rails]" alt="Rilakkuma relaxing">
-                <div class="dialogue pos-right">
+                <div class="scene-description">
+                    [SCENE: Rilakkuma sitting back-first against a grassy hill, eating a plate of pancakes]
+                </div>
+                <div class="dialogue right">
                     "Yawn... This breeze feels wonderful. Maybe it is time for a second breakfast..."
                 </div>
             </div>
@@ -179,8 +188,10 @@
                 <div class="narration-box">
                     Thomas screeched to a halt, his brakes grinding hard. He stared in utter amazement. He had seen many things on Sodor, but never a giant plush bear eating pancakes by the side of the track.
                 </div>
-                <img src="https://via.placeholder.com/500x400?text=[Thomas+Stops+In+Surprise]" alt="Thomas surprised">
-                <div class="dialogue pos-left">
+                <div class="scene-description">
+                    [SCENE: Thomas with wide eyes and a shocked expression, steam venting from his sides]
+                </div>
+                <div class="dialogue">
                     "Cinders and ashes! Hello there! You can't sit so close to the line, it isn't safe for a bear!"
                 </div>
             </div>
@@ -189,8 +200,10 @@
                 <div class="narration-box">
                     Rilakkuma slowly looked up, completely unbothered by the loud steam engine. He smiled gently, patted his stomach, and offered a small, sweet rice dumpling toward the big blue train.
                 </div>
-                <img src="https://via.placeholder.com/500x400?text=[Rilakkuma+Offers+Dango]" alt="Rilakkuma sharing food">
-                <div class="dialogue pos-right">
+                <div class="scene-description">
+                    [SCENE: Rilakkuma holding up a stick of three colorful dango dumplings toward Thomas]
+                </div>
+                <div class="dialogue right">
                     "Don't worry, little blue train. Stress makes your gears rust. Would you like a sweet dango snack?"
                 </div>
             </div>
@@ -203,8 +216,10 @@
                 <div class="narration-box">
                     Thomas didn't know what dango was, but he realized the soft bear meant no harm. Since his pistons were quite hot from the sudden stop, he decided a short rest wouldn't hurt his schedule after all.
                 </div>
-                <img src="https://via.placeholder.com/500x400?text=[Thomas+and+Rilakkuma+Talking]" alt="Thomas resting">
-                <div class="dialogue pos-left">
+                <div class="scene-description">
+                    [SCENE: Thomas resting on the tracks, looking much happier next to the giant bear]
+                </div>
+                <div class="dialogue">
                     "Well, I suppose a Really Useful Engine can spare two minutes to make a new friend. I am Thomas!"
                 </div>
             </div>
@@ -213,8 +228,10 @@
                 <div class="narration-box">
                     The two spent the afternoon sharing stories—Thomas explained how steam boilers work, while Rilakkuma demonstrated the absolute finest techniques for taking a perfect afternoon nap in the shade.
                 </div>
-                <img src="https://via.placeholder.com/500x400?text=[Sunset+at+the+Station]" alt="Sunset friendship">
-                <div class="dialogue pos-top-right">
+                <div class="scene-description">
+                    [SCENE: The sun setting over Sodor, Thomas and Rilakkuma relaxing together under a large oak tree]
+                </div>
+                <div class="dialogue right">
                     "Tomorrow, I will show you the big station, Rilakkuma!"
                 </div>
             </div>
